@@ -1,8 +1,18 @@
 ---
 ---
 ul li::marker {
-  content: "★ "; /* Or use "\2605 " */
-  font-size: 1.2em; /* Optional: resize star */
+  content: "★ ";
+  font-size: 1.2em;
+}
+
+img {
+  float: left; width: 50%; margin-right: 1.5rem;
+}
+
+@media only screen and (max-width: 600px) {
+  img {
+    width: 100%;
+  }
 }
 
 @import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
